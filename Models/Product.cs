@@ -26,6 +26,5 @@ namespace TicketSystem.Models
         public string Image { get; set; }
         public bool PromoFront { get; set; }
         public bool PromoDept { get; set; }
-
     }
 }

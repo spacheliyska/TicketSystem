@@ -4,7 +4,7 @@ using System.ComponentModel.DataAnnotations.Schema;
 
 namespace TicketSystem.Models 
 {
-    [Table ("audit")]
+    [Table ("audits")]
     public class Audit 
     {
         public int AuditId { get; set; }
